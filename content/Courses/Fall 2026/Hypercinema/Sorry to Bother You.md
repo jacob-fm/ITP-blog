@@ -1,0 +1,31 @@
+---
+draft: false
+type: reading
+author: Boots Riley
+text-title: Sorry to Bother You
+link:
+tags:
+  - film
+---
+
+## Summary
+
+We follow Cassius "Cash" Green as he attempts to escape poverty by rising the ranks as a telemarketer at a company called RegalView. Cash hopes to become a "power caller", which will make him rich and respected at work. He quickly learns that he has a gift for using his "white voice", and starts to see a lot of success. At the same time, Cash's friends, including his girlfriend Detroit, organize a union and subsequently a strike against RegalView. He joins them at first, but is then offered the promotion to power caller, which he accepts. Cash becomes a viral meme when he is hit in the head with a soda can while crossing the picket line. At work, he is invited by his manager (and seemingly the only other black power caller) to a party with the CEO of WorryFree, a client of RegalView which sells slave labor. At the party, he meets the CEO, Steve Lift, who wants to meet with him privately. Cash mistakenly goes through the wrong door, discovering a number of monstrous horse-people, whom are captives of Lift. Lift then offers Cash $100M to become a planted MLK figure for the horse people, to quell their inevitable uprising. Cash turns down the offer and exposes the horse-people thing to the press, which only makes WorryFree more profitable. After reuniting with his friends, they manage to finally hold the picket line strong for a day with the help of the horse-people. The movie ends with Cash moving from his fancy apartment back to the shoddy garage he started in, realizing the cocaine he snorted at the party was in fact the horse transformation drug, then in the final scene, as a full horse-man, breaking into Steve Lift's house with other horse-people (presumably to kill Lift).
+
+## Reflections
+
+First, some things I was iffy about.
+
+The movie really leans into its absurdity. I have mixed feelings about this. On the one hand, I appreciate the wild swings and the surprises. On the other hand, the whirlwind pacing makes it a bit difficult to sit with anything for more than a second. As absurd as many of the scenes are, I didn't laugh during this movie. It's possible that if I were to rewatch some of the scenes, I might find them hilarious, but in the context of an initial watch I mostly just had my eyebrows raised. I couldn't tell whether I was supposed to be laughing or not.
+
+Another thing I didn't really appreciate was the relationship/love triangle arc. While there are some stakes added to Cash's decisions by Detroit's presence, it didn't seem to impact the story all that much, and I didn't find myself that invested in their relationship. She breaks up with him over the scabbing, but the thing that brings him back to the union's side is primarily his experience at the party, not her. When Detroit hooks up with Squeeze, I didn't see a reason to care, and neither did Cash, who is more or less unbothered when Detroit tells him. He doesn't even want to know who it was. We can assume Squeeze is probably disappointed that Detroit returns to Cash, but that doesn't affect the story at all.
+
+I also found a lot of the acting in this movie felt strange to me, though maybe it's the everything else about it that made the acting seem off-kilter.
+
+Now, things I mostly liked.
+
+After watching, I found out online that the director, Boots Riley, did in fact work as a telemarketer for sometime, and based much of the movie off of his own experience. I think that lived experience adds a lot of specificity to some scenes that I really appreciate. For example, when Cash's coworker, an older black man, advises him to use his "white voice", I was expecting Cash to do an impression of a white guy, probably with a nasally voice and using some out-of-fashion slang (a trope in modern standup comedy that I find is quite overdone). At first, Cash does this sort of impression, but his coworker tells him that's not it - the point of the white voice is to sound completely relaxed and carefree, to talk to white people not as they sound, but how they think they're supposed to sound. Not only did I appreciate this jump up from the surface-level "this is how white people sound" joke, but it also is one of a number of examples where the writing makes a precise cultural or political critique, rather than a generic one. Instead of saying "white people have it good", the scene is now pointing out something more interesting, which might be lazily summarized by "white people, regardless of their own socioeconomic status, may buy into an image of whiteness which represents wealth and status". We later see a scene which illustrates this, where Cash sells some encyclopedias to a wealthy white bachelor on the premise that while girls he invites over will likely have seen other fancy apartments, they will be impressed by his worldliness upon seeing his encyclopedias on the shelf. I might have liked to see another scene or so illustrating this in other contexts, but this movie has very little time to spend on any one thing.
+
+I really appreciate Riley's sense for the way corporations interact with popular culture in America. When the video of Cash getting pelted by a soda can goes viral, there's a moment where we learn that the woman who threw the can has made a lucrative deal with the soda brand to promote their product. The phenomenon Riley is getting at reminds me of this quote from the video game *Disco Elysium*: "One may dye their hair green and wear their grandma's coat all they want. Capital has the ability to subsume all critiques into itself. Even those who would *critique* capital end up *reinforcing* it instead." This is also represented late in the movie when Cash reveals the horrible human experimentation being done by WorryFree to the world, and the result is that their stock price goes up, and cults show up around town worshipping the CEO. This was oddly reminiscent of current AI happenings, which makes this 2018 film seem a bit prescient.
+
+All told, while I felt the movie was a bit too chaotic for its own good, I did appreciate some of its zaniness as well as its sharp insights. There are a few other interesting bits of symbolism in this movie I didn't get to talk about, like the bloody headband, but I'm going to leave things here.
